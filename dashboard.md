@@ -1,6 +1,8 @@
-# Dashboard Progres Monetisasi
+# Dashboard Progres Monetisasi Fakta Unik
 
-Terakhir diperbarui: **Jumat, 11 Desember 2026, 16:44 WIB** oleh Quill.
+Pengganti dashboard Phoenix yang tidak bisa dibuka lagi — diperbarui Quill.
+
+Terakhir diperbarui: **Jumat, 11 Desember 2026, 16:47 WIB** oleh Quill.
 
 ## Ringkasan uang
 
