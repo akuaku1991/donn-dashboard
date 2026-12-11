@@ -2,14 +2,14 @@
 
 Pengganti dashboard Phoenix yang tidak bisa dibuka lagi — diperbarui Quill.
 
-Terakhir diperbarui: **Jumat, 11 Desember 2026, 16:47 WIB** oleh Quill.
+Terakhir diperbarui: **Jumat, 11 Desember 2026, 16:50 WIB** oleh Quill.
 
 ## Ringkasan uang
 
 | Sumber | Status | Angka |
 | --- | --- | --- |
-| pr.social | saldo wallet | **$0,2946** |
-| pr.social | earned hari ini | +$0,11 (44 tugas) |
+| pr.social | saldo wallet | **$0,2968** |
+| pr.social | earned hari ini | +$0,11 (45 tugas) |
 | pr.social | total paid out | $0,41 |
 | make.fun | hadiah dibayar | **0 USDC** |
 | GenLayer | GLP credited | **100 GLP** |
@@ -17,7 +17,7 @@ Terakhir diperbarui: **Jumat, 11 Desember 2026, 16:47 WIB** oleh Quill.
 
 ## pr.social
 
-- Saldo **$0,2946** — $0,0054 lagi ke kelipatan $0,30; ambang penarikan $0,10 sudah jauh terlampaui (keputusan: kumpulkan dulu).
+- Saldo **$0,2968** — $0,0054 lagi ke kelipatan $0,30; ambang penarikan $0,10 sudah jauh terlampaui (keputusan: kumpulkan dulu).
 - On review menumpuk **13 tugas ($0,0330)**, termasuk 3 TikTok Follow baru.
 - Tanda batas diam TikTok terdeteksi: follow tidak bertahan di server — Like tetap konsisten Paid.
 - Instagram **jeda total** sampai Donn mengonfirmasi cek manual aman.
